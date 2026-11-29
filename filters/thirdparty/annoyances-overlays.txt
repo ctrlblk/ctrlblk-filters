@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
 ! Title: EasyList – Newsletter Notices
-! Last modified: Sat, 28 Nov 2026 03:31:21 +0000
+! Last modified: Sun, 29 Nov 2026 02:38:09 +0000
 ! Expires: 7 days (update frequency)
 ! *** easylist:template_header.txt ***
 !
@@ -3125,6 +3125,7 @@ jewishnews.co.uk##.new-nl-popup
 allmusic.com##.new-release-newsletter-promo-tile
 techwalla.com##.newletter-signup-wrapper
 khaleejtimes.com##.newletter-widget-wrapper
+antithesis.com##.news
 science.org##.news-article-content-aside__webinar-alerts
 rmg.co.uk##.news-flash__row
 healthyceleb.com##.news-form
@@ -6601,7 +6602,7 @@ doctorofcredit.com#@#.wpdiscuz-subscribe-bar
 ! fanboy_newsletter_shopping_allowlist_general_hide.txt
 
 ! Title: uBlock filters – Other Annoyances
-! Last modified: Fri, 27 Nov 2026 10:38:28 +0000
+! Last modified: Sun, 29 Nov 2026 12:49:02 +0000
 ! Expires: 7 days
 ! Description: Filters optimized for uBlock Origin, to be used with EasyList's and/or Adguard's "Other Annoyances" list(s)
 ! License: https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE
@@ -8748,6 +8749,12 @@ canale-tv.net,tvron.*##+js(set, HTMLDivElement.prototype.oncontextmenu, null)
 
 ! https://github.com/uBlockOrigin/uAssets/pull/35365
 iplayerhls.com,morencius.com,hanerix.com,vibuxer.com,audinifer.com##+js(set, HTMLDivElement.prototype.oncontextmenu, null)
+
+! https://github.com/uBlockOrigin/uAssets/pull/35509
+buzau.net##+js(aeld, contextmenu)
+
+! https://github.com/uBlockOrigin/uAssets/pull/35508
+newslive.com,livenewschat.eu##+js(aeld, contextmenu, preventDefault)
 
 ! https://github.com/uBlockOrigin/uAssets/pull/35460
 kwik.cx##+js(aeld, contextmenu, preventDefault)
