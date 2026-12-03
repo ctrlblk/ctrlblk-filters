@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
 ! Title: EasyList – Newsletter Notices
-! Last modified: Mon, 30 Nov 2026 14:29:10 +0000
+! Last modified: Wed, 02 Dec 2026 03:35:50 +0000
 ! Expires: 7 days (update frequency)
 ! *** easylist:template_header.txt ***
 !
@@ -3670,6 +3670,7 @@ cookiesfordays.com,cookthestory.com,downshiftology.com,girlgonegourmet.com,halfb
 carnegieendowment.org##.slide-in
 thenewdaily.com.au##.slide-in-from-bottom
 blog.resy.com##.slot1
+sltrib.com##.slt-popup-overlay
 fanatical.com##.small-usp-bar
 eurogamer.net,thepopverse.com,vg247.com,www.rockpapershotgun.com##.smart-slot
 athlonsports.com,mensjournal.com,thestreet.com##.smart-slot-newsletters
@@ -6610,7 +6611,7 @@ doctorofcredit.com#@#.wpdiscuz-subscribe-bar
 ! fanboy_newsletter_shopping_allowlist_general_hide.txt
 
 ! Title: uBlock filters – Other Annoyances
-! Last modified: Tue, 01 Dec 2026 17:54:32 +0000
+! Last modified: Wed, 02 Dec 2026 05:27:18 +0000
 ! Expires: 7 days
 ! Description: Filters optimized for uBlock Origin, to be used with EasyList's and/or Adguard's "Other Annoyances" list(s)
 ! License: https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE
@@ -14671,3 +14672,8 @@ liddread.com##*:style(-webkit-touch-callout: default !important; -webkit-user-se
 ! https://github.com/uBlockOrigin/uAssets/issues/35515
 way2movies.vip##+js(aeld, /contextmenu|keydown/, preventDefault)
 way2movies.vip##+js(nostif, 'ie,250')
+
+! https://github.com/uBlockOrigin/uAssets/issues/35620
+webtoons.com###_dimForPopup
+webtoons.com##.ly_wrap
+webtoons.com##body:style(overflow:auto !important)

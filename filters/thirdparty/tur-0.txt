@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: SpkqhUh+BMwGslybW1Ihcw
-! Diff-Path: ../patches/13/13-s-1796156056-3600.patch
+! Checksum: 9kywOxShwIWQ2O7Brhd8Ag
+! Diff-Path: ../patches/13/13-s-1796253250-3600.patch
 ! Title: AdGuard Turkish filter
 ! Description: Filter list that specifically removes ads on websites in Turkish language.
-! Version: 2.0.70.33
-! TimeUpdated: 2026-12-01T20:11:07+00:00
+! Version: 2.0.70.39
+! TimeUpdated: 2026-12-02T23:10:14+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -36,11 +36,8 @@
 ||viiukuhe.com^$all
 ||keskin-pop.vip^
 ||opgg.beer^
-||x.creedimages.cfd^
 ||atdogan.site^
 ||ahatm12od.top^
-||keskin.vip^
-||lups1.site^
 ||testrole.care^
 ||mdznads.pages.dev^
 ||reklam.ibrahimyurttapan.com.tr^
@@ -53,21 +50,13 @@
 ||trpartners.io^$popup
 ||ahatm8od.top^
 ||statbest.in^
-||movturs.click^
-||dontmakethem.club^
 ||subaxe.xyz^
 ||ds.macellan.online^
-||kops1.site^
-||kingbaba.org^
-||yelads2.life^
 ||dizimax2.com^
-||rqr97sfd.xyz^
 ||siberreklam.com^$3p
 ||baglanbize.net^
 ||revotas.com^$3p
 ||cdn.cdnhipter.xyz^
-||kingads2.org^
-||gr.hdream.cfd^
 ||kriptoparahaber.care^
 ||alty.fun^
 ||hemenindir.to^
@@ -78,7 +67,6 @@
 ||finvest.care^$3p
 ||winaffiliates1.com^$3p
 ||pigeoon.com^$3p
-||trkwinaff13.com^
 ||adsby.io^
 ||ads724.com^
 ||policycounsel.org^$popup
@@ -90,11 +78,9 @@
 ://sportframe*.org^$3p
 ://sportframe*.cfd^$3p,image
 ||clbanners9.com^$all
-||referans.xyz^
 ||diken.xyz^
 ||likevertising.com^
 ||reklamdor.com^$3p
-||pophit.net^$3p
 ://r.reklam*.com^$3p
 ://say.ac^$3p
 ||venediktaciri.com^$3p
@@ -158,7 +144,6 @@
 ||indirads.org^$3p
 ||inegolreklam.net^$3p
 ||installads.net^$3p
-||installads.org^$3p
 ||ivr.com.tr^$3p
 ||iyisayfa.net^$3p
 ||kalitereklam.com^$3p
@@ -176,7 +161,6 @@
 ||partners.betbooaffiliates.com^
 ||partnerx.bethub.io^$all
 ||permato.com^$3p
-||piaads.com^$3p
 ||pmelon.com^$3p
 ||redsurf.ru/bn/$3p
 ||rek.yemlee.com^$3p
@@ -218,7 +202,6 @@
 ||bitcasino365.b-cdn.net^
 ||d2pspvbdjxwkpo.cloudfront.net^
 ||rotorfon.go-prod.dogt.xyz^
-||r.yabancidizi.in^
 ||ads.dygdigital.com^
 ||ads.igfhaber.com^
 ||ad.hepsiburada.com^
@@ -1604,6 +1587,8 @@ dirilispostasi.com,turkuazgazetesi.net,yenialanya.com,bugunkocaeli.com.tr,cagdas
 !
 ! NOTE: Specific rules
 !
+r10.net##main > div[class] > div.rPanel:has(> div.head > button > i.fa-close)
+r10.net##div[data-cname^="topbar"]
 ||fullhdfilmizle.fit/wp-content/themes/filmplus/ads-data.php
 shiftdelete.net##.sd-ad
 justintv-canli.online##video ~ div[class^="absolute inset-0 z-50 grid place-items-center bg-black"]
@@ -2946,7 +2931,6 @@ eksisozluk.com##.ad-doubleclickwebinterstital:remove()
 eksisozluk.com###search-box-ad
 nefisyemektarifleri.com##.recipe-cards-area > div > div#arsiv-native:upward(1)
 diziyo.*###contenedor > div[class*="onceki"]:has(> center > iframe[src*="/rklm/"])
-r10.net##body > main > div[class] > .rPanel:has(> .head:contains(/^Reklam $/))
 larende.com##body > div.container:has(> div.header_big_advert)
 forum.donanimhaber.com###PopularSicakFirsatTopicsContent > div[class="populersatir"]:has(> a > .populerbaslik > span:contains(/^\(ilandır\)$/))
 hurriyet.com.tr##.news-right-content > div.sticky-wrapper:has(> div.sticky > section.adv)
@@ -6273,9 +6257,9 @@ pornocudayi69.com##a[href][aria-label^="Bu alana reklam"]
 videoplays.cfd##.vast-ad-overlay
 /rek.xml|$domain=videoplays.cfd
 videoplays.cfd##+js(abort-on-stack-trace, document.createElement, getAdMountPoint)
-dizipalorjinal25.com##body > a[class^="pageskin-"]
-dizipalorjinal25.com##[aria-label="Reklam"]
-dizipalorjinal25.com##.has-pageskin:style(background-image: none !important;)
+dizipalorjinal26.com##body > a[class^="pageskin-"]
+dizipalorjinal26.com##[aria-label="Reklam"]
+dizipalorjinal26.com##.has-pageskin:style(background-image: none !important;)
 !
 ! Frequently changed domains: golbettv*.com
 ! Source: golbettv6.com
@@ -6523,8 +6507,8 @@ fixbettv84.com##.rnd-qwert
 ! aglint-enable no-invalid-modifiers
 /mahsunsports\d+\.xyz$/###openWheelBtn
 /mahsunsports\d+\.xyz$/###splash-banner
-mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports63.xyz###openWheelBtn
-mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports63.xyz###splash-banner
+mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports64.xyz###openWheelBtn
+mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports64.xyz###splash-banner
 mahsunsports.xyz###splash-banner
 mahsunsports.xyz###openWheelBtn
 ||blogger.googleusercontent.com/img/$domain=mahsunsports.xyz
@@ -6708,11 +6692,11 @@ turkzzersifsa3.blog,turkzzersifsa4.blog,turkzzersifsa5.blog,turkzzersifsa6.blog,
 /^turkifsalife\d+\.(blog\|lat)$/##+js(addEventListener-defuser, click, popUnder)
 /^turkifsalife\d+\.(blog\|lat)$/###block-2
 /^turkifsalife\d+\.(blog\|lat)$/##+js(addEventListener-defuser, click, tik_sayac)
-turkifsalifent2.site##+js(remove-node-text, script, reklamAcildi)
-turkifsalifent2.site##+js(addEventListener-defuser, DOMContentLoaded, app_advert)
-turkifsalifent2.site##+js(addEventListener-defuser, click, popUnder)
-turkifsalifent2.site###block-2
-turkifsalifent2.site##+js(addEventListener-defuser, click, tik_sayac)
+turkifsalifent3.site##+js(remove-node-text, script, reklamAcildi)
+turkifsalifent3.site##+js(addEventListener-defuser, DOMContentLoaded, app_advert)
+turkifsalifent3.site##+js(addEventListener-defuser, click, popUnder)
+turkifsalifent3.site###block-2
+turkifsalifent3.site##+js(addEventListener-defuser, click, tik_sayac)
 !
 ! Frequently changed domains: sotweturkifsa*.blog
 ! Source: sotweturkifsa8.blog
@@ -6887,10 +6871,10 @@ turkifsalar26.space,turkifsalar27.space,turkifsalar28.space,turkifsalar29.space,
 /patronmac\d+\.cfd$/##.background-link:style(display: none !important;)
 ||cdn.jsdelivr.net/*.mp4$domain=/patronmac\d+\.cfd$/
 ! aglint-enable no-invalid-modifiers
-patronmac102.cfd##body:style(background-image: none !important;)
-patronmac102.cfd##.background-link:style(display: none !important;)
-||blogger.googleusercontent.com/img/$domain=patronmac102.cfd
-||cdn.jsdelivr.net/*.mp4$domain=patronmac102.cfd
+patronmac104.cfd##body:style(background-image: none !important;)
+patronmac104.cfd##.background-link:style(display: none !important;)
+||blogger.googleusercontent.com/img/$domain=patronmac104.cfd
+||cdn.jsdelivr.net/*.mp4$domain=patronmac104.cfd
 !
 ! Frequently changed domains: turkifsaclub*.sbs
 ! Source: turkifsaclub.org
@@ -6899,24 +6883,24 @@ turkifsaclub.org##.ads-grid
 turkifsaclub.org##main > h3:contains(Sponsor Bannerlar)
 /turkifsaclub\d+\.sbs/##.ads-grid
 /turkifsaclub\d+\.sbs/##main > h3:contains(Sponsor Bannerlar)
-turkifsaclub237.sbs,turkifsaclub238.sbs,turkifsaclub239.sbs,turkifsaclub240.sbs##.ads-grid
-turkifsaclub237.sbs,turkifsaclub238.sbs,turkifsaclub239.sbs,turkifsaclub240.sbs##main > h3:contains(Sponsor Bannerlar)
+turkifsaclub237.sbs,turkifsaclub238.sbs,turkifsaclub239.sbs,turkifsaclub240.sbs,turkifsaclub241.sbs##.ads-grid
+turkifsaclub237.sbs,turkifsaclub238.sbs,turkifsaclub239.sbs,turkifsaclub240.sbs,turkifsaclub241.sbs##main > h3:contains(Sponsor Bannerlar)
 !
 ! Frequently changed domains: yavasgir*.com
 ! Source: yavasgir136.live
 ||yavasgir*.*/*.gif
 /yavasgir\d+\.(com\|live)/###ads-inside-main
 /yavasgir\d+\.(com\|live)/##+js(addEventListener-defuser, DOMContentLoaded, openPopup)
-yavasgir137.live,yavasgir138.live,yavasgir140.live,yavasgir141.live,yavasgir142.live,yavasgir144.live,yavasgir145.live,yavasgir146.live,yavasgir149.live,yavasgir150.live,yavasgir152.live,yavasgir157.live,yavasgir159.live,yavasgir160.live,yavasgir161.live,yavasgir165.live,yavasgir166.live,yavasgir167.live,yavasgir143.live,yavasgir155.live,yavasgir182.live,yavasgir183.live,yavasgir139.live,yavasgir147.live,yavasgir148.live,yavasgir151.live,yavasgir153.live,yavasgir154.live,yavasgir156.live,yavasgir158.live,yavasgir162.live,yavasgir163.live,yavasgir164.live,yavasgir168.live,yavasgir169.live,yavasgir170.live,yavasgir171.live,yavasgir172.live,yavasgir173.live,yavasgir174.live,yavasgir175.live,yavasgir176.live,yavasgir177.live,yavasgir178.live,yavasgir179.live,yavasgir180.live,yavasgir181.live,yavasgir184.live,yavasgir185.live,yavasgir186.live###ads-inside-main
-yavasgir137.live,yavasgir138.live,yavasgir140.live,yavasgir141.live,yavasgir142.live,yavasgir144.live,yavasgir145.live,yavasgir146.live,yavasgir149.live,yavasgir150.live,yavasgir152.live,yavasgir157.live,yavasgir159.live,yavasgir160.live,yavasgir161.live,yavasgir165.live,yavasgir166.live,yavasgir167.live,yavasgir143.live,yavasgir155.live,yavasgir182.live,yavasgir183.live,yavasgir139.live,yavasgir147.live,yavasgir148.live,yavasgir151.live,yavasgir153.live,yavasgir154.live,yavasgir156.live,yavasgir158.live,yavasgir162.live,yavasgir163.live,yavasgir164.live,yavasgir168.live,yavasgir169.live,yavasgir170.live,yavasgir171.live,yavasgir172.live,yavasgir173.live,yavasgir174.live,yavasgir175.live,yavasgir176.live,yavasgir177.live,yavasgir178.live,yavasgir179.live,yavasgir180.live,yavasgir181.live,yavasgir184.live,yavasgir185.live,yavasgir186.live##+js(addEventListener-defuser, DOMContentLoaded, openPopup)
+yavasgir137.live,yavasgir138.live,yavasgir140.live,yavasgir141.live,yavasgir142.live,yavasgir144.live,yavasgir145.live,yavasgir146.live,yavasgir149.live,yavasgir150.live,yavasgir152.live,yavasgir157.live,yavasgir159.live,yavasgir160.live,yavasgir161.live,yavasgir165.live,yavasgir166.live,yavasgir167.live,yavasgir143.live,yavasgir155.live,yavasgir182.live,yavasgir183.live,yavasgir139.live,yavasgir147.live,yavasgir148.live,yavasgir151.live,yavasgir153.live,yavasgir154.live,yavasgir156.live,yavasgir158.live,yavasgir162.live,yavasgir163.live,yavasgir164.live,yavasgir168.live,yavasgir169.live,yavasgir170.live,yavasgir171.live,yavasgir172.live,yavasgir173.live,yavasgir174.live,yavasgir175.live,yavasgir176.live,yavasgir177.live,yavasgir178.live,yavasgir179.live,yavasgir180.live,yavasgir181.live,yavasgir184.live,yavasgir185.live,yavasgir186.live,yavasgir187.live,yavasgir188.live###ads-inside-main
+yavasgir137.live,yavasgir138.live,yavasgir140.live,yavasgir141.live,yavasgir142.live,yavasgir144.live,yavasgir145.live,yavasgir146.live,yavasgir149.live,yavasgir150.live,yavasgir152.live,yavasgir157.live,yavasgir159.live,yavasgir160.live,yavasgir161.live,yavasgir165.live,yavasgir166.live,yavasgir167.live,yavasgir143.live,yavasgir155.live,yavasgir182.live,yavasgir183.live,yavasgir139.live,yavasgir147.live,yavasgir148.live,yavasgir151.live,yavasgir153.live,yavasgir154.live,yavasgir156.live,yavasgir158.live,yavasgir162.live,yavasgir163.live,yavasgir164.live,yavasgir168.live,yavasgir169.live,yavasgir170.live,yavasgir171.live,yavasgir172.live,yavasgir173.live,yavasgir174.live,yavasgir175.live,yavasgir176.live,yavasgir177.live,yavasgir178.live,yavasgir179.live,yavasgir180.live,yavasgir181.live,yavasgir184.live,yavasgir185.live,yavasgir186.live,yavasgir187.live,yavasgir188.live##+js(addEventListener-defuser, DOMContentLoaded, openPopup)
 !
 ! Frequently changed domains: cimcime*.*
 ! Source: cimcime141.live
 ||cimcime*.*/*.gif
 /cimcime\d+\.\w+$/###ads-inside-main
 /cimcime\d+\.\w+$/##+js(addEventListener-defuser, DOMContentLoaded, openPopup)
-cimcime188.live###ads-inside-main
-cimcime188.live##+js(addEventListener-defuser, DOMContentLoaded, openPopup)
+cimcime189.live###ads-inside-main
+cimcime189.live##+js(addEventListener-defuser, DOMContentLoaded, openPopup)
 !
 ! Frequently changed domains: askimyavas*.com
 ! Source: askimyavas.com
@@ -7305,10 +7289,10 @@ justintvizle550.top,justintvizle551.top,justintvizle552.top,justintvizle553.top,
 ! selcuksports2.com
 selcuksports2.com,selcuksports3.com,selcuksports4.com,selcuksports5.com,selcuksports6.com,selcuksports7.com,selcuksports8.com,selcuksports9.com,selcuksports10.com,selcuksports11.com,selcuksports12.com,selcuksports13.com,selcuksports14.com,selcuksports15.com,selcuksports16.com,selcuksports17.com,selcuksports18.com,selcuksports19.com,selcuksports20.com,selcuksports21.com##img[id^="top-ads-"]
 ! CASE 3 - probably fake
-||video.bsky.app/watch/*/playlist.m3u8$domain=taraftarium24bjk33.com
-||blogger.googleusercontent.com/img/$domain=taraftarium24bjk33.com
-taraftarium24bjk33.com,taraftarium24tvizle.com###ad-pageskin
-taraftarium24bjk33.com,taraftarium24tvizle.com##.playerStrip
+||video.bsky.app/watch/*/playlist.m3u8$domain=taraftarium24bjk34.com
+||blogger.googleusercontent.com/img/$domain=taraftarium24bjk34.com
+taraftarium24bjk34.com,taraftarium24tvizle.com###ad-pageskin
+taraftarium24bjk34.com,taraftarium24tvizle.com##.playerStrip
 taraftarium24tvizle.com##.listAd
 24taraftarium12.xyz##.betcio-banner
 24taraftarium12.xyz##.modal-overlay
@@ -7705,10 +7689,10 @@ hdfilmcehennemi27.org##body:style(background-image: none !important; cursor: aut
 ! Source: https://inattvgiris.one/ => https://inattv1298.xyz/
 /inattv\d+\.xyz/##.ads-container
 /inattv\d+\.xyz/##div[style="position:fixed; bottom:0px; left:0; width:100%; text-align:center; z-index:999999;"]
-inattv1331.xyz##.pageskin-wrapper > a[target="_blank"]
-||blogger.googleusercontent.com/img/$domain=inattv1331.xyz
-inattv1331.xyz##.ads-container
-inattv1331.xyz##div[style="position:fixed; bottom:0px; left:0; width:100%; text-align:center; z-index:999999;"]
+inattv1332.xyz##.pageskin-wrapper > a[target="_blank"]
+||blogger.googleusercontent.com/img/$domain=inattv1332.xyz
+inattv1332.xyz##.ads-container
+inattv1332.xyz##div[style="position:fixed; bottom:0px; left:0; width:100%; text-align:center; z-index:999999;"]
 ! aglint-disable no-invalid-modifiers
 !+ NOT_VALIDATE
 ||blogger.googleusercontent.com/img/$domain=/inattv\d+\.xyz/
