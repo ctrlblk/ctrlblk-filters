@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: 9kywOxShwIWQ2O7Brhd8Ag
-! Diff-Path: ../patches/13/13-s-1796253250-3600.patch
+! Checksum: jY16HWP4h8U5SdGMEsqznQ
+! Diff-Path: ../patches/13/13-s-1796357514-3600.patch
 ! Title: AdGuard Turkish filter
 ! Description: Filter list that specifically removes ads on websites in Turkish language.
-! Version: 2.0.70.39
-! TimeUpdated: 2026-12-02T23:10:14+00:00
+! Version: 2.0.70.44
+! TimeUpdated: 2026-12-04T04:09:01+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -288,7 +288,7 @@ kanunyolu.com.tr##+js(addEventListener-defuser, DOMContentLoaded, run)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/246266
 /turkifsa\d+\.best$/##+js(prevent-fetch, /pecannerous\.com|octo25\.me|brigsgunster\.com/)
 !+ PLATFORM(ext_ublock)
-turkifsa29.best##+js(prevent-fetch, /pecannerous\.com|octo25\.me|brigsgunster\.com/)
+turkifsa30.best##+js(prevent-fetch, /pecannerous\.com|octo25\.me|brigsgunster\.com/)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/241340
 ictihatlar.com.tr#@#.ad-unit:not(.textads)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/240680
@@ -6677,6 +6677,7 @@ turkifsa98.com,turkifsa99.com,turkifsa100.com,turkifsa105.com,turkifsa104.com,tu
 taraftarium24.io##a[href="https://t.co/2nHFzBJcJJ"]
 taraftarium24.io##.ads-container
 taraftarium24.io##.pageskin-wrapper
+||video.bsky.app/watch/*/playlist.m3u8$domain=taraftarium1092.xyz
 !
 ! Frequently changed domains: turkzzersifsa*.blog
 ! Source: turkzzersifsa3.blog
@@ -6828,8 +6829,8 @@ turkkizlar31.com,turkkizlar32.com,turkkizlar33.com,turkkizlar34.com,turkkizlar35
 ||dahahizli*.*/wp-content/uploads/*/Saha-468-in-60.jpg
 /dahahizli\d+\.(com\|live)$/###ads-inside-main
 /dahahizli\d+\.(com\|live)$/###video-player-ads
-dahahizli176.live###ads-inside-main
-dahahizli176.live###video-player-ads
+dahahizli177.live###ads-inside-main
+dahahizli177.live###video-player-ads
 !
 ! Frequently changed domains: hepbetspor*.cfd
 ! aglint-disable no-invalid-modifiers
@@ -6883,24 +6884,24 @@ turkifsaclub.org##.ads-grid
 turkifsaclub.org##main > h3:contains(Sponsor Bannerlar)
 /turkifsaclub\d+\.sbs/##.ads-grid
 /turkifsaclub\d+\.sbs/##main > h3:contains(Sponsor Bannerlar)
-turkifsaclub237.sbs,turkifsaclub238.sbs,turkifsaclub239.sbs,turkifsaclub240.sbs,turkifsaclub241.sbs##.ads-grid
-turkifsaclub237.sbs,turkifsaclub238.sbs,turkifsaclub239.sbs,turkifsaclub240.sbs,turkifsaclub241.sbs##main > h3:contains(Sponsor Bannerlar)
+turkifsaclub237.sbs,turkifsaclub238.sbs,turkifsaclub239.sbs,turkifsaclub240.sbs,turkifsaclub241.sbs,turkifsaclub242.sbs##.ads-grid
+turkifsaclub237.sbs,turkifsaclub238.sbs,turkifsaclub239.sbs,turkifsaclub240.sbs,turkifsaclub241.sbs,turkifsaclub242.sbs##main > h3:contains(Sponsor Bannerlar)
 !
 ! Frequently changed domains: yavasgir*.com
 ! Source: yavasgir136.live
 ||yavasgir*.*/*.gif
 /yavasgir\d+\.(com\|live)/###ads-inside-main
 /yavasgir\d+\.(com\|live)/##+js(addEventListener-defuser, DOMContentLoaded, openPopup)
-yavasgir137.live,yavasgir138.live,yavasgir140.live,yavasgir141.live,yavasgir142.live,yavasgir144.live,yavasgir145.live,yavasgir146.live,yavasgir149.live,yavasgir150.live,yavasgir152.live,yavasgir157.live,yavasgir159.live,yavasgir160.live,yavasgir161.live,yavasgir165.live,yavasgir166.live,yavasgir167.live,yavasgir143.live,yavasgir155.live,yavasgir182.live,yavasgir183.live,yavasgir139.live,yavasgir147.live,yavasgir148.live,yavasgir151.live,yavasgir153.live,yavasgir154.live,yavasgir156.live,yavasgir158.live,yavasgir162.live,yavasgir163.live,yavasgir164.live,yavasgir168.live,yavasgir169.live,yavasgir170.live,yavasgir171.live,yavasgir172.live,yavasgir173.live,yavasgir174.live,yavasgir175.live,yavasgir176.live,yavasgir177.live,yavasgir178.live,yavasgir179.live,yavasgir180.live,yavasgir181.live,yavasgir184.live,yavasgir185.live,yavasgir186.live,yavasgir187.live,yavasgir188.live###ads-inside-main
-yavasgir137.live,yavasgir138.live,yavasgir140.live,yavasgir141.live,yavasgir142.live,yavasgir144.live,yavasgir145.live,yavasgir146.live,yavasgir149.live,yavasgir150.live,yavasgir152.live,yavasgir157.live,yavasgir159.live,yavasgir160.live,yavasgir161.live,yavasgir165.live,yavasgir166.live,yavasgir167.live,yavasgir143.live,yavasgir155.live,yavasgir182.live,yavasgir183.live,yavasgir139.live,yavasgir147.live,yavasgir148.live,yavasgir151.live,yavasgir153.live,yavasgir154.live,yavasgir156.live,yavasgir158.live,yavasgir162.live,yavasgir163.live,yavasgir164.live,yavasgir168.live,yavasgir169.live,yavasgir170.live,yavasgir171.live,yavasgir172.live,yavasgir173.live,yavasgir174.live,yavasgir175.live,yavasgir176.live,yavasgir177.live,yavasgir178.live,yavasgir179.live,yavasgir180.live,yavasgir181.live,yavasgir184.live,yavasgir185.live,yavasgir186.live,yavasgir187.live,yavasgir188.live##+js(addEventListener-defuser, DOMContentLoaded, openPopup)
+yavasgir137.live,yavasgir138.live,yavasgir140.live,yavasgir141.live,yavasgir142.live,yavasgir145.live,yavasgir146.live,yavasgir157.live,yavasgir160.live,yavasgir143.live,yavasgir139.live,yavasgir147.live,yavasgir148.live,yavasgir154.live,yavasgir164.live,yavasgir188.live,yavasgir189.live,yavasgir144.live,yavasgir149.live,yavasgir150.live,yavasgir151.live,yavasgir152.live,yavasgir153.live,yavasgir155.live,yavasgir156.live,yavasgir158.live,yavasgir159.live,yavasgir161.live,yavasgir162.live,yavasgir163.live,yavasgir165.live,yavasgir166.live,yavasgir167.live,yavasgir168.live,yavasgir169.live,yavasgir170.live,yavasgir171.live,yavasgir172.live,yavasgir173.live,yavasgir174.live,yavasgir175.live,yavasgir176.live,yavasgir177.live,yavasgir178.live,yavasgir179.live,yavasgir180.live,yavasgir181.live,yavasgir182.live,yavasgir183.live,yavasgir184.live,yavasgir185.live,yavasgir186.live,yavasgir187.live###ads-inside-main
+yavasgir137.live,yavasgir138.live,yavasgir140.live,yavasgir141.live,yavasgir142.live,yavasgir145.live,yavasgir146.live,yavasgir157.live,yavasgir160.live,yavasgir143.live,yavasgir139.live,yavasgir147.live,yavasgir148.live,yavasgir154.live,yavasgir164.live,yavasgir188.live,yavasgir189.live,yavasgir144.live,yavasgir149.live,yavasgir150.live,yavasgir151.live,yavasgir152.live,yavasgir153.live,yavasgir155.live,yavasgir156.live,yavasgir158.live,yavasgir159.live,yavasgir161.live,yavasgir162.live,yavasgir163.live,yavasgir165.live,yavasgir166.live,yavasgir167.live,yavasgir168.live,yavasgir169.live,yavasgir170.live,yavasgir171.live,yavasgir172.live,yavasgir173.live,yavasgir174.live,yavasgir175.live,yavasgir176.live,yavasgir177.live,yavasgir178.live,yavasgir179.live,yavasgir180.live,yavasgir181.live,yavasgir182.live,yavasgir183.live,yavasgir184.live,yavasgir185.live,yavasgir186.live,yavasgir187.live##+js(addEventListener-defuser, DOMContentLoaded, openPopup)
 !
 ! Frequently changed domains: cimcime*.*
 ! Source: cimcime141.live
 ||cimcime*.*/*.gif
 /cimcime\d+\.\w+$/###ads-inside-main
 /cimcime\d+\.\w+$/##+js(addEventListener-defuser, DOMContentLoaded, openPopup)
-cimcime189.live###ads-inside-main
-cimcime189.live##+js(addEventListener-defuser, DOMContentLoaded, openPopup)
+cimcime190.live###ads-inside-main
+cimcime190.live##+js(addEventListener-defuser, DOMContentLoaded, openPopup)
 !
 ! Frequently changed domains: askimyavas*.com
 ! Source: askimyavas.com
