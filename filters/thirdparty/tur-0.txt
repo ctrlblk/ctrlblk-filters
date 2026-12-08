@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: FfrCLzgpU7uX3nwNB+LE9Q
-! Diff-Path: ../patches/13/13-s-1796616744-3600.patch
+! Checksum: 5AlEKcWSSCMYouC5ZKISuQ
+! Diff-Path: ../patches/13/13-s-1796742670-3600.patch
 ! Title: AdGuard Turkish filter
 ! Description: Filter list that specifically removes ads on websites in Turkish language.
-! Version: 2.0.70.53
-! TimeUpdated: 2026-12-07T04:10:07+00:00
+! Version: 2.0.70.58
+! TimeUpdated: 2026-12-08T15:08:22+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -288,7 +288,7 @@ kanunyolu.com.tr##+js(addEventListener-defuser, DOMContentLoaded, run)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/246266
 /turkifsa\d+\.best$/##+js(prevent-fetch, /pecannerous\.com|octo25\.me|brigsgunster\.com/)
 !+ PLATFORM(ext_ublock)
-turkifsa31.best##+js(prevent-fetch, /pecannerous\.com|octo25\.me|brigsgunster\.com/)
+turkifsa32.best##+js(prevent-fetch, /pecannerous\.com|octo25\.me|brigsgunster\.com/)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/241340
 ictihatlar.com.tr#@#.ad-unit:not(.textads)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/240680
@@ -6038,7 +6038,6 @@ isguc.org##td[width="200"] a[target="_blank"] img[width="200"][alt]
 ||amazonaws.com/cdn.fvbmedia.com/new_banners/
 ||amerikaliturk.com/media/banners/
 ||belge.com.tr/*uploads/*/banner-
-||biletbayisi.com/ucak-bileti
 ||bizimizmir.net/images_reklam/
 ||boluolay.com/banner.php
 ||boluolay.com/images/banner
@@ -6248,12 +6247,17 @@ pornocudayi69.com##a[href][aria-label^="Bu alana reklam"]
 !
 ! Frequently changed domains: dizipalorjinal*.com
 ! Source: dizipalorjinal9.com
+||video.bsky.app/watch/*/video.m3u8$domain=streamcorecdn.com
+/dizipalorjinal\d+\.com$/##a[rel~="sponsored"]
+/dizipalorjinal\d+\.com$/##body:style(background-image: none !important;)
 /dizipalorjinal\d+\.com$/##body > a[class^="pageskin-"]
 /dizipalorjinal\d+\.com$/##.has-pageskin:style(background-image: none !important;)
 /dizipalorjinal\d+\.com$/##[aria-label="Reklam"]
 videoplays.cfd##.vast-ad-overlay
 /rek.xml|$domain=videoplays.cfd
 videoplays.cfd##+js(abort-on-stack-trace, document.createElement, getAdMountPoint)
+dizipalorjinal27.com##a[rel~="sponsored"]
+dizipalorjinal27.com##body:style(background-image: none !important;)
 dizipalorjinal27.com##body > a[class^="pageskin-"]
 dizipalorjinal27.com##[aria-label="Reklam"]
 dizipalorjinal27.com##.has-pageskin:style(background-image: none !important;)
@@ -6792,9 +6796,9 @@ patrongol42.cfd##.top-banner-header
 patronlive63.cfd##.top-banner-header
 patronlive63.cfd##a[href="https://x.com/patronsporis"] ~ a[href][target="_blank"]:not(#telegram-link)
 ! patronfutbol*.cfd
-patronfutbol69.cfd##.channel-ad-item
-patronfutbol69.cfd##.top-banner-header
-patronfutbol69.cfd##a[href="https://x.com/patronsporis"] ~ a[href][target="_blank"]:not(#telegram-link)
+patronfutbol70.cfd##.channel-ad-item
+patronfutbol70.cfd##.top-banner-header
+patronfutbol70.cfd##a[href="https://x.com/patronsporis"] ~ a[href][target="_blank"]:not(#telegram-link)
 ! patronhd8.cfd
 patronhd10.cfd##.channel-ad-item
 patronhd10.cfd##.top-banner-header
@@ -6881,8 +6885,8 @@ turkifsaclub.org##.ads-grid
 turkifsaclub.org##main > h3:contains(Sponsor Bannerlar)
 /turkifsaclub\d+\.sbs/##.ads-grid
 /turkifsaclub\d+\.sbs/##main > h3:contains(Sponsor Bannerlar)
-turkifsaclub237.sbs,turkifsaclub238.sbs,turkifsaclub239.sbs,turkifsaclub240.sbs,turkifsaclub241.sbs,turkifsaclub242.sbs,turkifsaclub243.sbs,turkifsaclub244.sbs##.ads-grid
-turkifsaclub237.sbs,turkifsaclub238.sbs,turkifsaclub239.sbs,turkifsaclub240.sbs,turkifsaclub241.sbs,turkifsaclub242.sbs,turkifsaclub243.sbs,turkifsaclub244.sbs##main > h3:contains(Sponsor Bannerlar)
+turkifsaclub237.sbs,turkifsaclub238.sbs,turkifsaclub239.sbs,turkifsaclub240.sbs,turkifsaclub241.sbs,turkifsaclub242.sbs,turkifsaclub243.sbs,turkifsaclub244.sbs,turkifsaclub245.sbs##.ads-grid
+turkifsaclub237.sbs,turkifsaclub238.sbs,turkifsaclub239.sbs,turkifsaclub240.sbs,turkifsaclub241.sbs,turkifsaclub242.sbs,turkifsaclub243.sbs,turkifsaclub244.sbs,turkifsaclub245.sbs##main > h3:contains(Sponsor Bannerlar)
 !
 ! Frequently changed domains: yavasgir*.com
 ! Source: yavasgir136.live
@@ -7287,10 +7291,10 @@ justintvizle550.top,justintvizle551.top,justintvizle552.top,justintvizle553.top,
 ! selcuksports2.com
 selcuksports2.com,selcuksports3.com,selcuksports4.com,selcuksports5.com,selcuksports6.com,selcuksports7.com,selcuksports8.com,selcuksports9.com,selcuksports10.com,selcuksports11.com,selcuksports12.com,selcuksports13.com,selcuksports14.com,selcuksports15.com,selcuksports16.com,selcuksports17.com,selcuksports18.com,selcuksports19.com,selcuksports20.com,selcuksports21.com##img[id^="top-ads-"]
 ! CASE 3 - probably fake
-||video.bsky.app/watch/*/playlist.m3u8$domain=taraftarium24bjk36.com
-||blogger.googleusercontent.com/img/$domain=taraftarium24bjk36.com
-taraftarium24bjk36.com,taraftarium24tvizle.com###ad-pageskin
-taraftarium24bjk36.com,taraftarium24tvizle.com##.playerStrip
+||video.bsky.app/watch/*/playlist.m3u8$domain=taraftarium24bjk37.com
+||blogger.googleusercontent.com/img/$domain=taraftarium24bjk37.com
+taraftarium24bjk37.com,taraftarium24tvizle.com###ad-pageskin
+taraftarium24bjk37.com,taraftarium24tvizle.com##.playerStrip
 taraftarium24tvizle.com##.listAd
 24taraftarium12.xyz##.betcio-banner
 24taraftarium12.xyz##.modal-overlay
