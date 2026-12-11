@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
 ! Title: EasyList – Cookie Notices
-! Last modified: Thu, 10 Dec 2026 18:56:48 +0000
+! Last modified: Fri, 11 Dec 2026 11:10:01 +0000
 ! Expires: 7 days (update frequency)
 ! *** easylist:template_header.txt ***
 !
@@ -27419,6 +27419,7 @@ asna.ru##.modalCookies_root__356Q-
 shophair.ru##.modal_popup_sessid_box
 nspk.ru##.modals-cookies
 c-o-k.ru##.msg-text
+health-diet.ru##.mzr-cookie-notice
 eldorado.ru##.nK
 nbki.ru##.newcookies
 our-news.ru##.nn-cookie-bar
@@ -29199,7 +29200,7 @@ concursolutions.com,forbes.com,formula1.com,fortune.com,proximus.be,proximustv.b
 @@||zensus2022.de/SiteGlobals/Modules/CookieBanner/*/CookieBanner.json?$~third-party,xmlhttprequest
 
 ! Title: uBlock filters – Cookie Notices
-! Last modified: Wed, 09 Dec 2026 03:49:55 +0000
+! Last modified: Fri, 11 Dec 2026 15:11:43 +0000
 ! Expires: 7 days
 ! Description: Filters optimized for uBlock Origin, to be used with EasyList's and/or Adguard's "Cookie Notices" list(s)
 ! License: https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE
@@ -35013,3 +35014,6 @@ atlanticsuperstore.ca,fortinos.ca,maxi.ca,newfoundlandgrocerystores.ca,nofrills.
 
 ! reject
 marks.hn##+js(trusted-click-element, .ccm--decline-cookies, , 1000)
+
+! https://github.com/AdguardTeam/AdguardFilters/issues/249471
+gamingonlinux.com##+js(trusted-set-cookie-reload, gol_youtube_consent, yup)

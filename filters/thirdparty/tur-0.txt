@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: r6oDNaHb1TieWFVLevDcYA
-! Diff-Path: ../patches/13/13-s-1796915567-3600.patch
+! Checksum: Lbl3qlMB4XxF/p7Sbck3ZQ
+! Diff-Path: ../patches/13/13-s-1796998346-3600.patch
 ! Title: AdGuard Turkish filter
 ! Description: Filter list that specifically removes ads on websites in Turkish language.
-! Version: 2.0.70.64
-! TimeUpdated: 2026-12-10T15:09:59+00:00
+! Version: 2.0.70.67
+! TimeUpdated: 2026-12-11T14:10:47+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -290,7 +290,7 @@ kanunyolu.com.tr##+js(addEventListener-defuser, DOMContentLoaded, run)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/246266
 /turkifsa\d+\.best$/##+js(prevent-fetch, /pecannerous\.com|octo25\.me|brigsgunster\.com/)
 !+ PLATFORM(ext_ublock)
-turkifsa32.best##+js(prevent-fetch, /pecannerous\.com|octo25\.me|brigsgunster\.com/)
+turkifsa33.best##+js(prevent-fetch, /pecannerous\.com|octo25\.me|brigsgunster\.com/)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/241340
 ictihatlar.com.tr#@#.ad-unit:not(.textads)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/240680
@@ -6719,12 +6719,12 @@ turkzzersifsa3.blog,turkzzersifsa4.blog,turkzzersifsa5.blog,turkzzersifsa6.blog,
 /^turkifsalife(nt)?\d+\.(blog\|lat\|site)$/##+js(addEventListener-defuser, click, popUnder)
 /^turkifsalife(nt)?\d+\.(blog\|lat\|site)$/###block-2
 /^turkifsalife(nt)?\d+\.(blog\|lat\|site)$/##+js(addEventListener-defuser, click, tik_sayac)
-turkifsalifent4.site##+js(remove-node-text, script, reklamAcildi)
-turkifsalifent4.site##+js(no-window-open-if)
-turkifsalifent4.site##+js(addEventListener-defuser, DOMContentLoaded, app_advert)
-turkifsalifent4.site##+js(addEventListener-defuser, click, popUnder)
-turkifsalifent4.site###block-2
-turkifsalifent4.site##+js(addEventListener-defuser, click, tik_sayac)
+turkifsalifent5.site##+js(remove-node-text, script, reklamAcildi)
+turkifsalifent5.site##+js(no-window-open-if)
+turkifsalifent5.site##+js(addEventListener-defuser, DOMContentLoaded, app_advert)
+turkifsalifent5.site##+js(addEventListener-defuser, click, popUnder)
+turkifsalifent5.site###block-2
+turkifsalifent5.site##+js(addEventListener-defuser, click, tik_sayac)
 !
 ! Frequently changed domains: sotweturkifsa*.blog
 ! Source: sotweturkifsa8.blog
@@ -6856,8 +6856,8 @@ turkkizlar31.com,turkkizlar32.com,turkkizlar33.com,turkkizlar34.com,turkkizlar35
 ||dahahizli*.*/wp-content/uploads/*/Saha-468-in-60.jpg
 /dahahizli\d+\.(com\|live)$/###ads-inside-main
 /dahahizli\d+\.(com\|live)$/###video-player-ads
-dahahizli178.live###ads-inside-main
-dahahizli178.live###video-player-ads
+dahahizli179.live###ads-inside-main
+dahahizli179.live###video-player-ads
 !
 ! Frequently changed domains: hepbetspor*.cfd
 ! aglint-disable no-invalid-modifiers
@@ -7702,7 +7702,7 @@ sezonlukdizi3.com,sezonlukdizi5.com,sezonlukdizi6.com,sezonlukdizi7.com,sezonluk
 /canlitribun\d+\.top/##div#stream_holder > iframe#video_reklam
 !
 ! Frequently changed domains: hdfilmcehennemi*.org
-! Source: https://inattvgiris.one/ => https://t.co/3D4ep5ZtK4 / https://hdfilmcehennemi27.org/
+! Source: https://inattvgiris.one/ => https://hdfilmcehennemi27.org/
 /hdfilmcehennemi\d+.org/##.ads-container
 /hdfilmcehennemi\d+.org/##+js(no-window-open-if)
 /hdfilmcehennemi\d+.org/##body:style(background-image: none !important; cursor: auto !important;)
