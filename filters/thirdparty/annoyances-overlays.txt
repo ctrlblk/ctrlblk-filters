@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
 ! Title: EasyList – Newsletter Notices
-! Last modified: Wed, 09 Dec 2026 11:59:59 +0000
+! Last modified: Sat, 12 Dec 2026 06:09:17 +0000
 ! Expires: 7 days (update frequency)
 ! *** easylist:template_header.txt ***
 !
@@ -2625,6 +2625,7 @@ anthropocenemagazine.org,diycarserviceparts.co.uk,factkeepers.com,nutritioncare.
 realestatemagazine.ca##.et_newsletter_area
 sammyguru.com##.et_pb_row_0_tb_footer
 cocktailsaway.com##.et_pb_widget
+androidcentral.com,cyclingnews.com,nexttv.com,realhomes.com,t3.com,techradar.com,whathifi.com,whattowatch.com##.exit-intent
 captainaltcoin.com##.exit-intent-acm
 bookmundi.com##.exit-modal
 publicdomainreview.org##.exit-modal__shade
@@ -6624,7 +6625,7 @@ doctorofcredit.com#@#.wpdiscuz-subscribe-bar
 ! fanboy_newsletter_shopping_allowlist_general_hide.txt
 
 ! Title: uBlock filters – Other Annoyances
-! Last modified: Fri, 11 Dec 2026 18:03:01 +0000
+! Last modified: Sat, 12 Dec 2026 15:37:41 +0000
 ! Expires: 7 days
 ! Description: Filters optimized for uBlock Origin, to be used with EasyList's and/or Adguard's "Other Annoyances" list(s)
 ! License: https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE
@@ -8788,6 +8789,9 @@ bhoomtv.*##+js(aeld, keydown, preventDefault)
 bhoomtv.*##body[oncontextmenu="return false;"]:remove-attr(oncontextmenu)
 bhoomtv.*###playerContainer[oncontextmenu="return false;"]:remove-attr(oncontextmenu)
 
+! https://github.com/uBlockOrigin/uAssets/pull/35825
+digi24.ro##+js(set, HTMLDivElement.prototype.oncontextmenu, noopFunc)
+
 ! ================================================ END: Anti copy, right-click, devtools, text select etc. ==========================================================================
 
 ! ================================================================START: Anti-adblock ===============================================================================================
@@ -10527,8 +10531,7 @@ gamebanana.com##+js(aopr, adBlockDetected)
 gamebanana.com##+js(nostif, vSiteRefresher)
 
 ! https://github.com/uBlockOrigin/uAssets/issues/10888#issuecomment-1523943368
-www.reddit.com##[data-xpromo-view-san="xpromo|view|blocking_xpromo_nsfw_blocking"]:remove()
-www.reddit.com##div[id*="_xpromo_nsfw_blocking_"]
+www.reddit.com##div[id^="configured-xpromo-"]:remove()
 www.reddit.com###blocking-modal, body > div[style="position: fixed; inset: 0px; backdrop-filter: blur(4px);"], #nsfw-qr-dialog
 ! https://github.com/uBlockOrigin/uAssets/issues/21810#issuecomment-2782270465
 www.reddit.com##body[style*="overflow"]:style(overflow: auto !important;)
