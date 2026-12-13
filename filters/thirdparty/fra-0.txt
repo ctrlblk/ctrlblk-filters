@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: skaON5F2RFFz8FyTmz0IDg
-! Diff-Path: ../patches/16/16-s-1797099154-3600.patch
+! Checksum: SlUBBJwIVTsxK+EZ2aN8zg
+! Diff-Path: ../patches/16/16-s-1797145947-3600.patch
 ! Title: AdGuard French filter
 ! Description: Liste FR + AdGuard French filter. Filter list that specifically removes ads on websites in French language.
-! Version: 2.0.58.51
-! TimeUpdated: 2026-12-12T18:10:49+00:00
+! Version: 2.0.58.53
+! TimeUpdated: 2026-12-13T07:10:29+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -191,8 +191,6 @@ rmcbfmplay.com##+js(prevent-fetch, /www3\.doubleclick\.net|tagger\.opecloud\.com
 super-ethanol.com##+js(abort-current-script, chp_ads_blocker_detector)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/167991
 ||pmur.org/scripts/HuffP_abChoice.js$domain=huffingtonpost.fr
-! https://github.com/AdguardTeam/AdguardFilters/issues/166960
-lequipe.fr#@#.ad-box:not(#ad-banner):not(:empty)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/163478
 benjaminellisbernard.fr##+js(abort-on-property-read, adsBlocked)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/166857
@@ -227,7 +225,7 @@ empire-anime.com,empire-streamz.fr,empire-streaming.*,empire-stream.net##+js(set
 ! https://github.com/AdguardTeam/AdguardFilters/issues/151986
 malekal.com##+js(prevent-fetch, js.sddan.com)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/150608
-ebookdz.com#@#.ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox)
+ebookdz.com#@#.ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)
 ebookdz.com##body:style(overflow-y: auto !important;)
 ebookdz.com###abDetectorModal:style(display: none !important;)
 ebookdz.com##+js(abort-on-property-read, ABDetector)
@@ -301,7 +299,6 @@ sudinfo.be##+js(set-constant, bAdBlocker, false)
 @@||service.videoplaza.tv/proxy/pulse-sdk-html5/*/latest.min.js$domain=sudinfo.be
 ! https://github.com/AdguardTeam/AdguardFilters/issues/113462
 lesechos.fr#@#.adBox
-lesechos.fr#@#.ad-box:not(#ad-banner):not(:empty)
 ! https://github.com/uBlockOrigin/uAssets/issues/12099
 @@||rustica.fr/*.iads.js
 rustica.fr##+js(abort-on-property-write, dtctAB)

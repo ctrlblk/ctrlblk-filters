@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
 ! Title: EasyList – Cookie Notices
-! Last modified: Sat, 12 Dec 2026 06:09:17 +0000
+! Last modified: Sat, 12 Dec 2026 22:44:20 +0000
 ! Expires: 7 days (update frequency)
 ! *** easylist:template_header.txt ***
 !
@@ -19775,6 +19775,8 @@ mrbeastjobs.com,swapped.com,umbc.edu##[aria-label="Cookie preferences"]
 kalkulatory.marciniwuc.com##[aria-label="Cookies i prywatność"]
 docs.nats.io,ideal.house##[aria-label="Cookies"]
 khanacademy.org##[aria-label="Notification Banner"]
+brisbanetimes.com.au,smh.com.au,theage.com.au,watoday.com.au##[aria-label="Privacy policy update notice"]
+afr.com,nine.com.au##[aria-label="Privacy policy update"]
 goldenglobes.com,popsugar.com,punchdrink.com,thedodo.com,thrillist.com##[aria-label="Terms of Use/Your Privacy Rights"]
 stocktwits.com##[aria-label="We Care About Your Privacy"]
 itesco.sk,tesco.*##[aria-label="consent-banner"]
@@ -27486,6 +27488,7 @@ culture.ru##.styles_CookieNotify__p_Rn1
 coffeemania.ru##.styles__NotificationContainer-sc-1ivwl44-0
 auchan.ru##.styles_acceptCookieAlert__7Tijv
 lada.ru##.styles_container__1obM5
+56orb.ru,atas.info,bel.ru,gorod55.ru,inkazan.ru,karelinform.ru,kubanpress.ru,kursdela.biz,mkset.ru,muksun.fm,nashgorod.ru,newizv.ru,newkhakasiya.online,newsnn.ru,newstracker.ru,novostivolgograda.ru,prmira.ru,properm.ru,rosbalt.ru,rostovgazeta.ru,tagilcity.ru,transsibinfo.com,udm-info.ru,vostokmedia.com,zr.media##.styles_container__uVZ0U
 cloud.ru##.styles_cookiePolicy__VPjHs
 1c.ru##.styles_root__Jht0k
 cloud.ru##.styles_root__NF3YF
@@ -29190,7 +29193,7 @@ concursolutions.com,forbes.com,formula1.com,fortune.com,proximus.be,proximustv.b
 @@||zensus2022.de/SiteGlobals/Modules/CookieBanner/*/CookieBanner.json?$~third-party,xmlhttprequest
 
 ! Title: uBlock filters – Cookie Notices
-! Last modified: Fri, 11 Dec 2026 15:11:43 +0000
+! Last modified: Sun, 13 Dec 2026 19:44:42 +0000
 ! Expires: 7 days
 ! Description: Filters optimized for uBlock Origin, to be used with EasyList's and/or Adguard's "Cookie Notices" list(s)
 ! License: https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE
@@ -35007,3 +35010,9 @@ marks.hn##+js(trusted-click-element, .ccm--decline-cookies, , 1000)
 
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249471
 gamingonlinux.com##+js(trusted-set-cookie-reload, gol_youtube_consent, yup)
+
+! Accept
+duunitori.fi##+js(trusted-click-element, when-visible:.gdpr-modal__button--accept)
+
+! Mandatory + functional
+hintaseuranta.fi##+js(trusted-set-cookie, cookieyes-consent, 'consent:yes,action:yes,necessary:yes,functional:yes,analytics:no,performance:no,advertisement:no,other:no', 1year)
