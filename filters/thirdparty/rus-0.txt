@@ -10407,6 +10407,7 @@ esputnik.com,~webinars.esputnik.com##body.cl-noscroll > .cl-dialog[style*="posit
 pcprogs.net#?#body:-abp-has(> .subscribe[style="display: block;"]) > .overlay
 pinterest.com##div[class*="ScreenBanner"]
 lenta.ru##div[class*="cation js-"]
+grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##div[class*="detail"][class*="video-recommendation"]
 noworries.news##div[class*="remodal"]
 muzofon.com##div[class*="simplemodal"]
 5sfer.com##div[class^="charlotte-"]
@@ -16619,6 +16620,7 @@ direct.farm##.desktop-context > div[class*="_cover_"]
 zakon.kz##.desktop-full-advert
 euroki.org##.desktop_banners
 www.ixbt.com##.desktopcontainer
+pravilamag.ru#?#.detail-page__article:-abp-has(> div .wrap--ad-bg)
 camtasia.com.ua##.details > a[href="http://gamelion.net/"]
 playground.ru##.dfp-container
 qna.habr.com##.dfp_label
@@ -22813,8 +22815,6 @@ $csp=script-src-attr 'none',domain=eurointegration.com.ua|sportanalytic.com|note
 @@||statika.mpsuadv.ru/scripts/*.js|$script,domain=trychatgpt.ru
 @@||stravers.live^$third-party,subdocument
 @@||stravers.live^$~third-party
-@@||thealloha.club^$third-party,subdocument
-@@||thealloha.club^$~third-party
 https://*adtech_uid=$~third-party,xmlhttprequest,domain=livejournal.com|olegmakarenko.ru|periskop.su|shakko.ru|shiro-kino.ru|vadimrazumov.ru
 ||captcha-api.yandex.ru^$domain=drive2.ru
 ||eg.ru^$csp=script-src 'self' 'unsafe-eval' https:
@@ -30394,6 +30394,12 @@ fastpic.org,~new.fastpic.org##a[href*="/big/"]:remove-attr(target)
 fastpic.org,~new.fastpic.org##a[href*="/fullview/"]:remove-attr(target)
 fastpic.org,~new.fastpic.org##a[href="https://static.fastpic.ru/FastPicUploader.apk"]:remove-attr(target)
 fastpic.org,~new.fastpic.org##body > template:remove()
+!
+! Independent Media
+grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##+js(set, Object.prototype.autoplay, undefined)
+grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##.horizontal-video__loader
+grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##.vertical-video__loader
+grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##.vjs-loading-spinner
 !
 ! Mail.RU
 mail.ru###grid div[class^="feed__"]:remove()
