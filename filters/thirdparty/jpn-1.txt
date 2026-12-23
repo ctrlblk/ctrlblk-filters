@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: xXyKxLV/maP5YiAPK7Mz2g
-! Diff-Path: ../patches/7/7-s-1797923508-3600.patch
+! Checksum: gtkF8rh2aS0NZBkZGGBjAA
+! Diff-Path: ../patches/7/7-s-1798024205-3600.patch
 ! Title: AdGuard Japanese filter
 ! Description: Filter that enables ad blocking on websites in Japanese language.
-! Version: 2.0.79.51
-! TimeUpdated: 2026-12-22T07:10:45+00:00
+! Version: 2.0.79.55
+! TimeUpdated: 2026-12-23T11:09:06+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -1162,6 +1162,8 @@ kyukyoku-matome.com##.widget_pc_ad
 !-------JS----------
 !-------------------
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250402
+goldennews.blog.jp##+js(remove-node-text, script, selectRandomProduct)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/223378
 !+ NOT_PLATFORM(windows, mac, android, cli, ios, ext_safari)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/211472
@@ -1172,8 +1174,6 @@ sports.tv.rakuten.co.jp##+js(json-prune, result.paths.[].ad_info)
 akibablog.blog.jp##+js(abort-current-script, document.write, sitejack)
 ! Leftover
 kasegeru.blog.jp##+js(remove-node-text, #text, /スポンサードリンク：?|楽天広告：/)
-! Ads
-blog.livedoor.jp##+js(remove-node-text, script, selectRandomProduct)
 ! overlay
 erommd-street.com##+js(abort-current-script, document.createElement, overview)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/192076
@@ -1650,6 +1650,7 @@ hostlove.com###index_nav > h1:style(padding-top: 30px!important;)
 /wp-content/uploads/2024/09/fanza_ad$image
 !
 ! Malware/Phishing
+.icu/lp/$subdocument,3p
 ://cart-registration-payment-*.com/$document
 /api/download.php?action=init|$xhr
 /download/cloud/c9_googlePlayCashBack_*.apk$document
@@ -2004,6 +2005,9 @@ gundamlog.com###more > iframe[src^="https://richlink.blogsys.jp"]
 !
 ! NOTE: Specific rules
 !
+||goldennews.blog.jp/js/article_top_
+goldennews.blog.jp##div[class$="sale-wrapper"]
+goldennews.blog.jp##div.article-main2 > div.reprint + div[style^="margin: "]:has(> div > div > div > a[href^="https://www.amazon.co.jp/dp/"])
 kenbiya.com###box_side_right > .box_banner
 higashiaichi.jp##.client_ads
 ||higashiaichi.jp/images/client_ads/
@@ -3697,7 +3701,7 @@ matomecup.com###left > div.plugin1_outline:has(> div.plugin1_title:contains(Ｐ�
 voisjp.me,teller.jp##div[id^="im-"]
 goisu.net##.adM
 ||travel.co.jp/js/common/loadadara.js
-tver.jp##+js(json-prune, ads, name sources)
+tver.jp##+js(json-prune, ads)
 tver.jp##+js(json-prune, data.adData)
 tver.jp##+js(adjust-setTimeout, /nrWrapper\(\)|n\.setTimeoutIds_\.has\(i\)/, 10000)
 ||cdn-ads.api.tv-tokyo.co.jp^$media,redirect=noop-1s.mp4
@@ -12312,8 +12316,6 @@ blog.livedoor.jp##.popularArticleWithImage > div > a[href^="https://www.mgstage.
 blog.livedoor.jp##div[class^="article-body"] > dt.net[id] > span[style="background-color: rgb(255, 255, 255); font-size: 68.75%;"] > div[style$="word-break: break-all;"]
 blog.livedoor.jp##.fluct-2ad
 blog.livedoor.jp###pickrightcon > .right-container-ads
-blog.livedoor.jp##.kiziue > #product-container
-blog.livedoor.jp##div[class^="article"] > div[class^="article-"] ~ div[class^="article-"] > dl + div[style^="margin:"][style*="#f"]
 javtheater.com##.cbanner
 javtheater.com##div[class^="chatbanner"]
 mensnonno.jp##.inarticle-ad
@@ -12330,7 +12332,6 @@ blog.livedoor.jp##.plugin-memo:has(> div.side > table a[href*="amazon.co.jp/exec
 blog.livedoor.jp##:matches-path(/advantagehigai) div[class^="article-body"] > blockquote:has(> a[href="http://www.kamesan-law.com/"])
 blog.livedoor.jp##:matches-path(/kumokumowatawata) .t_b ~ div:not([class]) > span[style="margin: 0px; padding: 0px; min-height: 0px; orphans: 2; background-repeat: repeat repeat;"]
 blog.livedoor.jp##:matches-path(/kumokumowatawata) div[class^="article-body"] a[href^="https://partner.bitget.com/bg/"], b[style^="orphans: 2;"][style*="font-size: 13.6px;"]
-blog.livedoor.jp##:matches-path(/goldennews) a[href^="https://www.amazon.co.jp"],a[href^="https://amzn.to"]
 blog.livedoor.jp##:matches-path(/umadori0726) .entry-body > div[align="center"]:has(+ div[class^="google-2ad"])
 blog.livedoor.jp##:matches-path(/rbkyn844) .sidetitle:contains(スポンサー)
 blog.livedoor.jp##.plugin-memo:has(> div.side > center > iframe[src^="//rcm-fe.amazon-adsystem.com"])
@@ -12385,8 +12386,6 @@ blog.livedoor.jp##div[class*="-outer"] div[class^="article-body"] > a[style^="wo
 blog.livedoor.jp##div[class*="-outer"] div[class^="article-body"] > a[style^="word-break: break-all;"][href^="https://www.dlsite.com/"][rel="noopener sponsored"]
 blog.livedoor.jp##div[class^="article-body"] > div > span[style="font-family: \"MS PGothic\";"] ~ div:not([class]) a[rel="noopener sponsored"][href^="https://www.dlsite.com/"]
 blog.livedoor.jp##div[class^="article-body"] > div[style="font-family: \"MS PGothic\";"] > a[href^="https://al."][href*="/?lurl="]
-||blog.livedoor.jp/goldennews/article_top_info.js
-||blog.livedoor.jp/goldennews/js/article_top_info.js
 blog.livedoor.jp###sidecolumnbody > a[href^="https://hb.afl.rakuten.co.jp/ichiba/"]
 ||blogimg.jp/er0000/imgs/2/1/21bef91a.jpg
 ||blogimg.jp/erodouginsi/imgs/5/8/58a4965d.jpg$domain=blog.livedoor.jp

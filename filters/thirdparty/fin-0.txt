@@ -2,7 +2,7 @@
 ! Title: Adblock List for Finland
 ! Description: Finnish adblock list
 ! Expires: 4 days
-! Last modified: Sat, 19 Dec 2026 01:51:08 +0200
+! Last modified: Tue, 22 Dec 2026 21:34:19 +0200
 ! Homepage: https://github.com/finnish-easylist-addition/finnish-easylist-addition
 ! License: https://unlicense.org/
 ! Raportoi mainoksenestoon liittyvistä ongelmista tai estämättömistä mainoksista täällä / Please report adblocking related issues or unblocked ads at:
@@ -41,7 +41,8 @@ ylojarvenuutiset.fi##^.omamainos-responsive
 
 ||adservice.google.com/adsid/integrator.js$xhr,redirect=noop.txt,domain=telsu.fi
 ||doubleclick.net^$xmlhttprequest,redirect=nooptext,domain=puhekupla.com
-||v.fwmrm.net/ad/g/1$removeparam=caid
+! Needed for MV3
+||v.fwmrm.net/ad/g/*Nelonen$script,removeparam=caid,important
 
 ! -----NETWORK FILTERS END-----
 
