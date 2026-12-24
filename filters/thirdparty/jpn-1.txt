@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: gtkF8rh2aS0NZBkZGGBjAA
-! Diff-Path: ../patches/7/7-s-1798024205-3600.patch
+! Checksum: bnqzAJ0jlMGi4Z3T+MDgnA
+! Diff-Path: ../patches/7/7-s-1798110600-3600.patch
 ! Title: AdGuard Japanese filter
 ! Description: Filter that enables ad blocking on websites in Japanese language.
-! Version: 2.0.79.55
-! TimeUpdated: 2026-12-23T11:09:06+00:00
+! Version: 2.0.79.61
+! TimeUpdated: 2026-12-24T11:08:57+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -463,6 +463,8 @@
 ! https://github.com/AdguardTeam/AdguardFilters/issues/247367
 hitorikoubou.com,erotaredogaonly.xyz,hirotron.com,jyankuotakarakanteidan.blogspot.com,lyrics-jpop.net,marvelousact.hatenablog.jp,masa-web.jp,monte-carlo-lab.pages.dev,presscarry.com,travel-bookmark.net,momoiroadult.com##+js(set-constant, __ninjaAdMaxAbdLoaded, true)
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250515
+!+ NOT_PLATFORM(ext_chromium_mv3, ext_ff)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250158
 knshow.com##+js(set-local-storage-item, abw, 0)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249854
@@ -475,8 +477,6 @@ fujiyama.tv#@#.ad-slot
 ! www.slorepo.com anti-adb
 slorepo.com##+js(no-setTimeout-if, bait)
 slorepo.com##+js(prevent-fetch, doubleclick.net)
-! https://github.com/AdguardTeam/AdguardFilters/issues/244783
-||plicy.net/Js/pw-guard.js
 ! https://github.com/AdguardTeam/AdguardFilters/issues/242937
 onepiecelabs.tonuriaz.info##+js(no-setTimeout-if, /resolve|native/, 300)
 ! fuucdayo.com anti-adb
@@ -496,7 +496,8 @@ e-words.jp###abmessage
 ! https://github.com/AdguardTeam/AdguardFilters/issues/237504
 ! https://github.com/AdguardTeam/AdguardFilters/issues/234737
 ! https://github.com/AdguardTeam/AdguardFilters/issues/234232
-tonuriaz.info,wakuraw.com,klmanga.cloud,trogiupnhanh.com,mangaruu.com,rawfree.top,soraraw.*##+js(abort-on-stack-trace, AbortController, probeFetchResult)
+! setupAdblockGuard
+tonuriaz.info,wakuraw.com,klmanga.cloud,trogiupnhanh.com,mangaruu.com,rawfree.top,soraraw.*##+js(abort-on-stack-trace, Promise.all, detectAdBlock)
 tonuriaz.info,wakuraw.com,klmanga.cloud,trogiupnhanh.com,mangaruu.com,rawfree.top,soraraw.*##+js(set-constant, navigator.brave, undefined)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/233289
 @@||genshin-soku.com/wp-content/plugins/amazon-egift-donation/assets/front.js
@@ -2005,6 +2006,7 @@ gundamlog.com###more > iframe[src^="https://richlink.blogsys.jp"]
 !
 ! NOTE: Specific rules
 !
+||digimart.net/app/public/js/widgets.js$domain=snrec.jp
 ||goldennews.blog.jp/js/article_top_
 goldennews.blog.jp##div[class$="sale-wrapper"]
 goldennews.blog.jp##div.article-main2 > div.reprint + div[style^="margin: "]:has(> div > div > div > a[href^="https://www.amazon.co.jp/dp/"])
@@ -2027,9 +2029,9 @@ goxfile.net##.ad-preview-overlay
 roboin.io##article > article > h1 ~ div[class^="_"]:has(> div > ins.adsbygoogle)
 kotaro269.com###pc-footer-ad
 eiga.com,kochinews.co.jp,libre-co.com,livedoor.com,living.jp,mobagate.net,news.infoseek.co.jp##.ad-box
-/\.com\/[0-9a-z]+\/[A-Za-z]+\?z=\d+$/$script,~3p,domain=matomeantena.com
-matomeantena.com##+js(abort-current-script, document.createElement, /(adu|wipe)\.js/)
-matomeantena.com##.list > li:has(> span.text > a[href^="/feed-click/"][rel^="noopener noreferrer"])
+/\.com\/[0-9a-z]+\/[A-Za-z]+\?z=[0-9]+$/$script,~3p,match-case,domain=matomeantena.com|nullpoantenna.com
+matomeantena.com,nullpoantenna.com##+js(abort-current-script, document.createElement, /(adu|wipe)\.js/)
+matomeantena.com,nullpoantenna.com##.list > li:has(> span.text > a[href^="/feed-click/"][rel^="noopener noreferrer"])
 ||kosei.hitorikoubou.com/assets/admax-result.js
 ||kosei.hitorikoubou.com/assets/interstitial.js
 ||hito.hitorikoubou.com/adstir.html
@@ -2052,7 +2054,6 @@ trip-partner.jp##.bI > a[rel="nofollow noopener"] > img
 trip-partner.jp##.fQ:has(> p > a[href^="https://cv-measurement.com/ad/"])
 chaos-giga.com##.dmm_product_card
 ||pics.dmm.com/mono/$domain=ftbucket.info
-||matomeantena.com/*.json|$xhr
 seikyuresyasokuho.com,teyvatsokuho.com##.above-single-comment-aria
 teyvatsokuho.com##.widget-footer-right
 mhosokuho.com,mugendaianantasokuho.com,ntesokuho.com,seikyuresyasokuho.com,teyvatsokuho.com##.widget-index-top div[style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap;"]
@@ -2210,8 +2211,8 @@ pormo.me##+js(addEventListener-defuser, click, ad-nex.com)
 hoikaten.com,gofile-douga.com##[aria-label="広告"]
 gofile-douga.com##article[aria-label="PR"]
 gofile-douga.com##.grid > div.col-span-2:has(> div.relative.max-w-full > div[aria-label="広告"])
-matomeantena.com###ranking_ad1
-matomeantena.com###ranking_ad2
+matomeantena.com,nullpoantenna.com###ranking_ad1
+matomeantena.com,nullpoantenna.com###ranking_ad2
 ||pormo.me/*/wipe.js
 daily-gadget.net##div[class^="JP_DGG_"][class$="_cls"]
 ullu-egg.com##[class^="kn"]
@@ -4641,8 +4642,10 @@ eow.alc.co.jp##.rectangle_right
 eow.alc.co.jp###eijiro_pc_top_01
 cyclesports.jp##.newsWrap > .banner
 ||nullpoantenna.com/w/$script
+||nullpoantenna.com/*.json|$xhr
 ||matomeantena.com/w/$script
-nullpoantenna.com,matomeantena.com##li[data-exposure]
+||matomeantena.com/*.json|$xhr
+matomeantena.com,nullpoantenna.com##li[data-exposure]
 yomiuri.co.jp###latest_list > .p-ad-list-item + li.p-list-item
 yomiuri.co.jp##.p-ad-txt-wrap
 yomiuri.co.jp##.p-ad-list-item
@@ -11188,6 +11191,7 @@ dev-dev.net,hamusoku.com,poweruse.seesaa.net,2ch.logpo.jp,mt-soft.sakura.ne.jp,h
 bukknas.hatenablog.com,komykomy7.hatenablog.jp,cofure.hatenablog.com,fireyoshida.com,comic11.hatenablog.com,blog.munieru.jp,anou4649.hatenablog.com,nomolk.hatenablog.com,moognyk.jp,noaboutsnote.hatenablog.com##.hatena-asin-detail
 ogeji.hatenablog.com##.entry-content > .code ~ table[style*="width:300px"]
 wiki.seesaa.jp##.ad-boomapp
+||googletagmanager.com/gtm.js$domain=ejje.weblio.jp
 ||weblio.jp/e7/jsad/
 ejje.weblio.jp##.sideBlock:has(> div.adlantiss_frame)
 ejje.weblio.jp##.sideBlock:has(> div.indexSideAdTop)
@@ -12560,6 +12564,8 @@ itest.5ch.io,itest.bbspink.com##.res_ad
 itest.bbspink.com##div[class^="sproutad_"]
 itest.5ch.io,itest.bbspink.com##[class*="js-ads-content-top_"]
 !
+!+ NOT_PLATFORM(ios, ext_safari)
+/\.com\/[0-9a-f]{10}\/[0-9a-z]{4,6}\/[0-9a-f]{14}\.jpg/$image,~3p,domain=matomeantena.com|nullpoantenna.com
 !+ NOT_PLATFORM(ios, ext_android_cb, ext_safari)
 kokopyon.net##+js(remove-attr, href, .topentry_text a, stay)
 !+ NOT_OPTIMIZED
