@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: JYu/75NcHhqpwVgsDs9LHg
-! Diff-Path: ../patches/9/9-s-1798038734-3600.patch
+! Checksum: ehJuuftxI795ETJ2N4erNA
+! Diff-Path: ../patches/9/9-s-1798186370-3600.patch
 ! Title: AdGuard Spanish/Portuguese filter
 ! Description: Filter list that specifically removes ads on websites in Spanish, Portuguese, and Brazilian Portuguese languages.
-! Version: 2.0.36.91
-! TimeUpdated: 2026-12-23T15:10:46+00:00
+! Version: 2.0.36.94
+! TimeUpdated: 2026-12-25T08:12:03+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -202,6 +202,9 @@
 !
 !
 !
+! https://github.com/uBlockOrigin/uAssets/issues/29245
+unlimplay.com##+js(abort-current-script, Math.random, bloqueador)
+@@||unlimplay.com^$generichide
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250215
 darkmahou.cc##+js(set-constant, dmSupportConfig, undefined)
 darkmahou.cc#@#.ad-slot
@@ -262,7 +265,7 @@ remedioscase.xyz##+js(prevent-fetch, adsbygoogle)
 pastes.app###support-notice-modal
 ! https://github.com/uBlockOrigin/uAssets/issues/34454
 3xyaoi.com##+js(abort-current-script, Math.random, /_adbTrigger|_lockScreen|bloqueador/)
-3xyaoi.com##+js(abort-current-script, RegExp.prototype.test, /detect/i)
+3xyaoi.com##+js(remove-node-text, script, offsetHeight===0)
 3xyaoi.com#@#.c-ads
 3xyaoi.com#@#.sponsored-ad
 3xyaoi.com#@#.ad_wrapper
@@ -1772,6 +1775,7 @@ safez.es,payad.lat,uberxviral.com,eldiario24hrs.com,constanteonline.com,acortaz.
 ! https://github.com/AdguardTeam/AdguardFilters/issues/159538
 ! https://github.com/AdguardTeam/AdguardFilters/issues/159034
 ! Links to tulink.org can be found on pelisenhd.org
+! Probably obsolete. For historical reference only
 !
 ! https://github.com/AdguardTeam/AdguardFilters/issues/174863
 ! gatonplayseries.com
@@ -2398,6 +2402,7 @@ jovempan.com.br##.fortytwo-ads-bg
 hardwarepremium.com##[id^="aswift_"]
 hardwarepremium.com##.a-wrap-base
 hardwarepremium.com##a[href="https://go.hardwarepremium.com/r/cpmOiK"]
+webmotors.com.br###search-container > main > div[class^="_card_"]
 webmotors.com.br##div[class^="layout-main-content_IabHeader_"]:has(> #busca_leaderboard)
 peliplayhd.com##.pphd-auto-download-btn
 seriesflixhd.win,seriesflixhd.*##+js(set-constant, __POP_AD_LOCK__, true)
